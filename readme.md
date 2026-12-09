@@ -39,6 +39,7 @@ Good writing needs none of these. They help with what surrounds it: keeping a lo
 - [Grammarly](https://www.grammarly.com) - Spelling, grammar and tone as you type.
 - [LanguageTool](https://languagetool.org) - An open-source checker for many languages.
 - [Hemingway Editor](https://hemingwayapp.com) - Marks long sentences, adverbs and the passive voice.
+- [Revise AI](https://www.revise.net/) - An AI writing editor that suggests grammar, clarity and style improvements as tracked changes you accept or reject; free plan, paid plans for more words.
 
 ## Words
 
