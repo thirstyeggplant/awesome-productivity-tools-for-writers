@@ -54,6 +54,7 @@ Good writing needs none of these. They help with what surrounds it: keeping a lo
 - [Readwise](https://readwise.io) - Gathers your highlights from books and articles and shows them to you again.
 - [Raindrop.io](https://raindrop.io) - Bookmarks with tags and full-text search.
 - [Instapaper](https://www.instapaper.com) - Saves articles to read later, without clutter.
+- [ReMynd](https://remyndai.com) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 
 ## Habits
 
