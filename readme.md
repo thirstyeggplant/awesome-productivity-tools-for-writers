@@ -23,6 +23,7 @@ Good writing needs none of these. They help with what surrounds it: keeping a lo
 - [Atticus](https://www.atticus.io) - Writing and book formatting in one, on any system; bought once.
 - [Vellum](https://vellum.pub) - Makes handsome ebooks and print books on the Mac.
 - [Manuskript](https://www.theologeek.ch/manuskript/) - A free, open-source tool for planning and writing novels.
+- [ReadHandwriting](https://readhandwriting.com) - Turns 10–100 pages of handwritten drafts or scanned PDFs into one editable Word (.docx) file with `[unclear]` markers; 1 free preview/day, then $9.90 per 100 pages bought once (no subscription).
 
 ## Plain and quiet editors
 
