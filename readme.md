@@ -20,6 +20,7 @@ Good writing needs none of these. They help with what surrounds it: keeping a lo
 - [Scrivener](https://www.literatureandlatte.com/scrivener/overview) - Keeps a book as scenes and chapters you can rearrange, with research beside it; bought once.
 - [Ulysses](https://ulysses.app) - A calm Markdown writing app for Apple devices.
 - [Reedsy Studio](https://reedsy.com/studio) - A free online book editor that typesets as you write.
+- [Quarry](https://thestoryshack.com/writer/novel-writing-software/) - Draft a book in scenes, keep character notes beside the text and export chapters to Word. Free plan with an optional subscription.
 - [Atticus](https://www.atticus.io) - Writing and book formatting in one, on any system; bought once.
 - [Vellum](https://vellum.pub) - Makes handsome ebooks and print books on the Mac.
 - [Manuskript](https://www.theologeek.ch/manuskript/) - A free, open-source tool for planning and writing novels.
